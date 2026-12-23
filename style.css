@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+:root { --navy:#07132f; --panel:#101f4a; --gold:#f5c84c; --gold2:#ffe9a1; --white:#f7f8ff; --muted:#b8c4e7; }
+body { margin:0; min-height:100vh; color:var(--white); font-family:"Hind","Poppins",sans-serif; background:radial-gradient(circle at 50% 5%,#263b83 0,#101d49 38%,#050b20 100%); }
+.app-shell { width:min(1120px,94%); margin:0 auto; padding:22px 0 14px; }
+.topbar { display:flex; align-items:center; gap:14px; padding:12px 18px; border:1px solid #5265a2; border-radius:18px; background:#08132edb; box-shadow:0 12px 35px #0005; }
+.brand-mark { display:grid; place-items:center; width:58px; height:58px; flex:none; border:3px solid var(--gold); border-radius:50%; color:var(--gold); font:800 22px Poppins,sans-serif; box-shadow:0 0 18px #f5c84c66; }
+.topbar h1 { margin:0; color:var(--gold2); font-size:clamp(20px,3vw,30px); font-weight:800; }
+.topbar p { margin:0; color:var(--muted); font:600 10px Poppins,sans-serif; letter-spacing:2px; }
+.sound-btn { margin-left:auto; border:1px solid #6679b7; background:#172957; color:white; border-radius:30px; padding:9px 14px; cursor:pointer; }
+.screen { margin:24px auto; padding:clamp(22px,5vw,48px); border:1px solid #5265a2; border-radius:24px; background:linear-gradient(145deg,#14275aee,#091633f5); box-shadow:0 22px 65px #0006; }
+.hidden { display:none !important; }
+.start-screen,.result-screen { text-align:center; max-width:800px; }
+.start-orb { display:grid; place-items:center; width:112px; height:112px; margin:0 auto 18px; border:5px double var(--gold); border-radius:50%; color:var(--gold); font:800 36px Poppins,sans-serif; text-shadow:0 0 18px #f5c84c; box-shadow:0 0 35px #f5c84c55,inset 0 0 25px #f5c84c22; }
+.eyebrow { color:var(--gold); font-weight:700; letter-spacing:2px; }
+.start-screen h2 { margin:8px 0 12px; font-size:clamp(30px,6vw,54px); line-height:1.2; font-weight:800; }
+.start-screen h2 span { color:var(--gold); }
+.intro { max-width:620px; margin:0 auto; color:#d5def9; font-size:18px; line-height:1.8; }
+.start-facts { display:flex; justify-content:center; gap:14px; margin:28px 0; flex-wrap:wrap; }
+.start-facts div { min-width:125px; padding:12px 18px; border:1px solid #6477b4; border-radius:14px; background:#081633; }
+.start-facts strong,.start-facts small { display:block; }
+.start-facts strong { color:var(--gold); font-size:24px; }
+.start-facts small { color:var(--muted); }
+.gold-btn { border:0; border-radius:30px; padding:14px 30px; color:#211700; background:linear-gradient(110deg,#ffe99a,#e9ad27); font-size:18px; font-weight:800; box-shadow:0 7px 22px #e9ad2744; cursor:pointer; transition:transform .2s,filter .2s; }
+.gold-btn:hover { transform:translateY(-2px); filter:brightness(1.08); }
+.voice-note,.bottom-hint { color:var(--muted); font-size:14px; margin-top:18px; }
+.game-screen { padding:clamp(16px,3vw,32px); }
+.game-topline { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.game-topline strong { display:block; font-size:24px; }
+.current-prize { text-align:right; }
+.current-prize small { display:block; color:var(--muted); }
+.current-prize strong { color:var(--gold); font-size:24px; }
+.game-layout { display:grid; grid-template-columns:minmax(0,1fr) 260px; gap:22px; align-items:start; }
+.question-card { padding:24px; text-align:center; border:2px solid #d6b54d; border-radius:18px; background:linear-gradient(120deg,#182d69,#101d49); }
+.category { display:inline-block; margin-bottom:10px; padding:4px 13px; border-radius:20px; color:#1b1608; background:var(--gold); font-weight:700; }
+.question-card h2 { margin:5px 0; font-size:clamp(20px,3vw,28px); line-height:1.5; }
+.answers-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:18px; }
+.answer-btn { display:flex; align-items:center; gap:12px; min-height:68px; padding:12px 15px; text-align:left; color:white; background:#142958; border:1px solid #657bb9; border-radius:13px; font:500 16px "Hind",sans-serif; cursor:pointer; transition:.2s; }
+.answer-btn:hover:not(:disabled) { border-color:var(--gold); background:#233d79; }
+.answer-btn:disabled { cursor:default; opacity:1; }
+.answer-letter { display:grid; place-items:center; flex:none; width:34px; height:34px; border-radius:50%; color:var(--gold); border:1px solid var(--gold); font:700 14px Poppins,sans-serif; }
+.answer-btn.correct { background:#145b45; border:2px solid #55e3a4; }
+.answer-btn.incorrect { background:#702d3b; border:2px solid #ff7185; }
+.feedback { margin-top:16px; padding:14px 18px; border-radius:12px; line-height:1.7; font-size:16px; }
+.feedback.success { background:#104c3b; border:1px solid #55e3a4; }
+.feedback.failure { background:#612737; border:1px solid #ff7185; }
+.next-btn { display:block; margin:18px 0 0 auto; }
+.ladder-panel { padding:18px; border:1px solid #697dbb; border-radius:16px; background:#081633; }
+.ladder-panel h3 { margin:0 0 10px; text-align:center; color:var(--gold); font-size:20px; }
+.prize-ladder { list-style:none; padding:0; margin:0; }
+.prize-ladder li { margin:5px 0; padding:5px 10px; border-radius:7px; color:#c4d0f2; font:500 14px Poppins,"Hind",sans-serif; }
+.prize-ladder li.active { color:#1e1704; background:var(--gold); font-weight:800; }
+.prize-ladder li.passed { color:#77e8b5; }
+.trophy { font-size:66px; }
+.result-screen h2 { font-size:clamp(28px,5vw,46px); color:var(--gold); }
+.result-message { color:#d7e0fb; font-size:18px; }
+.won-card { max-width:420px; margin:24px auto; padding:22px; border:2px solid var(--gold); border-radius:18px; background:#081633; }
+.won-card small,.won-card strong { display:block; }
+.won-card small { color:var(--muted); }
+.won-card strong { color:var(--gold); font-size:clamp(28px,5vw,42px); font-weight:800; }
+footer { padding:8px; text-align:center; color:#9eadd7; font-size:13px; }
+@media(max-width:760px) { .game-layout { grid-template-columns:1fr; } .ladder-panel { order:2; } .prize-ladder { display:grid; grid-template-columns:1fr 1fr; gap:2px 8px; } }
+@media(max-width:520px) { .app-shell { width:96%; padding-top:10px; } .topbar { padding:10px; gap:9px; } .brand-mark { width:46px; height:46px; font-size:18px; } .topbar p { letter-spacing:1px; font-size:8px; } .sound-btn { padding:7px 9px; font-size:12px; } .answers-grid { grid-template-columns:1fr; } .screen { margin:14px auto; border-radius:17px; } .game-topline strong,.current-prize strong { font-size:19px; } }

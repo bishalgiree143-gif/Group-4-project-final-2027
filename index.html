@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>कौन बनेगा करोडपति | KBC Quiz</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+       <a href="Home.html" class="logo">
+            <span class="logo-icon">✦</span>
+         KBC Quiz
+        </a>
+      <div class="brand-mark">KBC</div>
+      <div><h1>कौन बनेगा करोडपति</h1><p>KNOWLEDGE • COURAGE • CROREPATI</p></div>
+      <button id="soundToggle" class="sound-btn" type="button" aria-pressed="true">🔊 आवाज: ON</button>
+    </header>
+
+    <section id="startScreen" class="screen start-screen">
+      <div class="start-orb">KBC</div>
+      <p class="eyebrow">स्वागत छ तपाईंलाई</p>
+      <h2>के तपाईं बन्न सक्नुहुन्छ<br><span>एक करोडपति?</span></h2>
+      <p class="intro">१० प्रश्नको सही उत्तर दिनुहोस्। प्रत्येक सही उत्तरसँगै पुरस्कार राशि बढ्दै जानेछ। एउटा गलत उत्तरले खेल समाप्त हुनेछ।</p>
+      <div class="start-facts">
+        <div><strong>१०</strong><small>प्रश्न</small></div>
+        <div><strong>१ करोड</strong><small>अन्तिम पुरस्कार</small></div>
+        <div><strong>नेपाली</strong><small>आवाज घोषणा</small></div>
+      </div>
+      <button id="startButton" class="gold-btn" type="button">खेल सुरु गर्नुहोस् ▶</button>
+      <p class="voice-note">🔔 आवाजका लागि Start थिचेपछि ब्राउजरको आवाज सुविधा प्रयोग हुनेछ।</p>
+    </section>
+
+    <section id="gameScreen" class="screen game-screen hidden">
+      <div class="game-topline">
+        <div><span class="eyebrow">प्रश्न</span><strong id="questionNumber">१ / १०</strong></div>
+        <div class="current-prize"><small>हालको पुरस्कार</small><strong id="currentPrize">रु. ०</strong></div>
+      </div>
+      <div class="game-layout">
+        <section class="question-area">
+          <div class="question-card">
+            <div class="category" id="category">कम्प्युटर ज्ञान</div>
+            <h2 id="questionText">प्रश्न यहाँ देखिनेछ</h2>
+          </div>
+          <div id="optionsContainer" class="answers-grid"></div>
+          <div id="feedback" class="feedback hidden" role="status"></div>
+          <button id="nextButton" class="gold-btn next-btn hidden" type="button">अर्को प्रश्न →</button>
+        </section>
+        <aside class="ladder-panel">
+          <h3>पुरस्कार सूची</h3>
+          <ol id="prizeLadder" class="prize-ladder"></ol>
+        </aside>
+      </div>
+      <p class="bottom-hint">सही उत्तर छान्नुहोस् • गलत उत्तर भए खेल समाप्त हुनेछ</p>
+    </section>
+
+    <section id="resultScreen" class="screen result-screen hidden">
+      <div class="trophy">🏆</div>
+      <p class="eyebrow">खेल समाप्त</p>
+      <h2 id="resultTitle">धन्यवाद!</h2>
+      <p id="resultMessage" class="result-message"></p>
+      <div class="won-card"><small>तपाईंले जित्नुभएको पुरस्कार</small><strong id="wonAmount">रु. ०</strong></div>
+      <button id="restartButton" class="gold-btn" type="button">फेरि खेल्नुहोस् ↻</button>
+    </section>
+
+    <footer>© 2026 KBC Quiz • शैक्षिक मनोरञ्जनका लागि बनाइएको खेल</footer>
+  </main>
+</body>
+</html>
